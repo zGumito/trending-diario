@@ -1,148 +1,118 @@
 {
   "fonte": "https://github.com/trending?since=daily",
-  "coletado_em_brt": "2026-12-05T09:17-03:00",
-  "data": "2026-12-05",
-  "total": 14,
+  "coletado_em_brt": "2026-12-06T09:15-03:00",
+  "data": "2026-12-06",
+  "total": 11,
   "repos": [
     {
       "posicao": 1,
-      "repo": "Infisical/infisical",
-      "link": "https://github.com/Infisical/infisical",
-      "descricao": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "linguagem": "TypeScript",
-      "estrelas_total": 31605,
-      "forks": 2643,
-      "estrelas_hoje": 513
-    },
-    {
-      "posicao": 2,
-      "repo": "jundot/omlx",
-      "link": "https://github.com/jundot/omlx",
-      "descricao": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "linguagem": "Python",
-      "estrelas_total": 24312,
-      "forks": 2293,
-      "estrelas_hoje": 75
-    },
-    {
-      "posicao": 3,
-      "repo": "unslothai/unsloth",
-      "link": "https://github.com/unslothai/unsloth",
-      "descricao": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "linguagem": "Python",
-      "estrelas_total": 80970,
-      "forks": 7592,
-      "estrelas_hoje": 175
-    },
-    {
-      "posicao": 4,
-      "repo": "mattpocock/skills",
-      "link": "https://github.com/mattpocock/skills",
-      "descricao": "Skills for Real Engineers. Straight from my .agents directory.",
-      "linguagem": "Shell",
-      "estrelas_total": 340003,
-      "forks": 28800,
-      "estrelas_hoje": 1117
-    },
-    {
-      "posicao": 5,
-      "repo": "bitcoin/bitcoin",
-      "link": "https://github.com/bitcoin/bitcoin",
-      "descricao": "Bitcoin Core integration/staging tree",
-      "linguagem": "C++",
-      "estrelas_total": 91169,
-      "forks": 39585,
-      "estrelas_hoje": 309
-    },
-    {
-      "posicao": 6,
       "repo": "Niko1221/Strata",
       "link": "https://github.com/Niko1221/Strata",
       "descricao": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "linguagem": "C++",
-      "estrelas_total": 51449,
-      "forks": 5898,
-      "estrelas_hoje": 787
+      "estrelas_total": 52653,
+      "forks": 6078,
+      "estrelas_hoje": 1171
     },
     {
-      "posicao": 7,
-      "repo": "ggml-org/llama.cpp",
-      "link": "https://github.com/ggml-org/llama.cpp",
-      "descricao": "LLM inference in C/C++",
+      "posicao": 2,
+      "repo": "bitcoin/bitcoin",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "descricao": "Bitcoin Core integration/staging tree",
       "linguagem": "C++",
-      "estrelas_total": 137402,
-      "forks": 26573,
-      "estrelas_hoje": 169
-    },
-    {
-      "posicao": 8,
-      "repo": "cursor/plugins",
-      "link": "https://github.com/cursor/plugins",
-      "descricao": "Cursor plugin specification and official plugins",
-      "linguagem": "TypeScript",
-      "estrelas_total": 21775,
-      "forks": 2691,
+      "estrelas_total": 91438,
+      "forks": 39675,
       "estrelas_hoje": 276
     },
     {
-      "posicao": 9,
-      "repo": "thesysdev/openui",
-      "link": "https://github.com/thesysdev/openui",
-      "descricao": "The Open Standard for Generative UI",
+      "posicao": 3,
+      "repo": "andrewyng/openworker",
+      "link": "https://github.com/andrewyng/openworker",
+      "descricao": "",
+      "linguagem": "Python",
+      "estrelas_total": 21059,
+      "forks": 3055,
+      "estrelas_hoje": 423
+    },
+    {
+      "posicao": 4,
+      "repo": "jundot/omlx",
+      "link": "https://github.com/jundot/omlx",
+      "descricao": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "linguagem": "Python",
+      "estrelas_total": 24605,
+      "forks": 2368,
+      "estrelas_hoje": 307
+    },
+    {
+      "posicao": 5,
+      "repo": "Infisical/infisical",
+      "link": "https://github.com/Infisical/infisical",
+      "descricao": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "linguagem": "TypeScript",
-      "estrelas_total": 17693,
-      "forks": 1260,
-      "estrelas_hoje": 969
+      "estrelas_total": 32269,
+      "forks": 2741,
+      "estrelas_hoje": 702
     },
     {
-      "posicao": 10,
-      "repo": "Alishahryar1/free-claude-code",
-      "link": "https://github.com/Alishahryar1/free-claude-code",
-      "descricao": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "linguagem": "Python",
-      "estrelas_total": 76872,
-      "forks": 11977,
-      "estrelas_hoje": 388
-    },
-    {
-      "posicao": 11,
-      "repo": "figma/mcp-server-guide",
-      "link": "https://github.com/figma/mcp-server-guide",
-      "descricao": "A guide on how to use the Figma MCP server",
-      "linguagem": "Python",
-      "estrelas_total": 2291,
-      "forks": 235,
-      "estrelas_hoje": 7
-    },
-    {
-      "posicao": 12,
+      "posicao": 6,
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "descricao": "Chrome DevTools for coding agents",
       "linguagem": "TypeScript",
-      "estrelas_total": 60781,
-      "forks": 4962,
-      "estrelas_hoje": 346
+      "estrelas_total": 61172,
+      "forks": 5058,
+      "estrelas_hoje": 405
     },
     {
-      "posicao": 13,
-      "repo": "VoltAgent/awesome-design-md",
-      "link": "https://github.com/VoltAgent/awesome-design-md",
-      "descricao": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "linguagem": null,
-      "estrelas_total": 134023,
-      "forks": 14688,
-      "estrelas_hoje": 687
+      "posicao": 7,
+      "repo": "debpalash/VoiceStudio",
+      "link": "https://github.com/debpalash/VoiceStudio",
+      "descricao": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "linguagem": "Python",
+      "estrelas_total": 123820,
+      "forks": 13889,
+      "estrelas_hoje": 756
     },
     {
-      "posicao": 14,
+      "posicao": 8,
+      "repo": "RinDig/icm-architect",
+      "link": "https://github.com/RinDig/icm-architect",
+      "descricao": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "linguagem": "Python",
+      "estrelas_total": 6634,
+      "forks": 570,
+      "estrelas_hoje": 2810
+    },
+    {
+      "posicao": 9,
+      "repo": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "descricao": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "linguagem": "Python",
+      "estrelas_total": 81431,
+      "forks": 7688,
+      "estrelas_hoje": 476
+    },
+    {
+      "posicao": 10,
+      "repo": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "descricao": "The Open Standard for Generative UI",
+      "linguagem": "TypeScript",
+      "estrelas_total": 18733,
+      "forks": 1362,
+      "estrelas_hoje": 1055
+    },
+    {
+      "posicao": 11,
       "repo": "ArnasDon/wacrm",
       "link": "https://github.com/ArnasDon/wacrm",
       "descricao": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "linguagem": "TypeScript",
-      "estrelas_total": 3070,
-      "forks": 7248,
-      "estrelas_hoje": 156
+      "estrelas_total": 3407,
+      "forks": 7389,
+      "estrelas_hoje": 357
     }
   ]
 }
