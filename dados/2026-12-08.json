@@ -1,0 +1,218 @@
+{
+  "fonte": "https://github.com/trending?since=daily",
+  "coletado_em_brt": "2026-12-08T11:41-03:00",
+  "data": "2026-12-08",
+  "total": 21,
+  "repos": [
+    {
+      "posicao": 1,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "descricao": "Chrome DevTools for coding agents",
+      "linguagem": "TypeScript",
+      "estrelas_total": 62063,
+      "forks": 5264,
+      "estrelas_hoje": 400
+    },
+    {
+      "posicao": 2,
+      "repo": "helm/helm",
+      "link": "https://github.com/helm/helm",
+      "descricao": "The Kubernetes Package Manager",
+      "linguagem": "Go",
+      "estrelas_total": 30667,
+      "forks": 7986,
+      "estrelas_hoje": 17
+    },
+    {
+      "posicao": 3,
+      "repo": "RinDig/icm-architect",
+      "link": "https://github.com/RinDig/icm-architect",
+      "descricao": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "linguagem": "Python",
+      "estrelas_total": 9709,
+      "forks": 941,
+      "estrelas_hoje": 1704
+    },
+    {
+      "posicao": 4,
+      "repo": "ruvnet/ruflo",
+      "link": "https://github.com/ruvnet/ruflo",
+      "descricao": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "linguagem": "TypeScript",
+      "estrelas_total": 83237,
+      "forks": 9840,
+      "estrelas_hoje": 135
+    },
+    {
+      "posicao": 5,
+      "repo": "prettier/prettier",
+      "link": "https://github.com/prettier/prettier",
+      "descricao": "Prettier is an opinionated code formatter.",
+      "linguagem": "JavaScript",
+      "estrelas_total": 52562,
+      "forks": 5102,
+      "estrelas_hoje": 17
+    },
+    {
+      "posicao": 6,
+      "repo": "fluxcd/flux2",
+      "link": "https://github.com/fluxcd/flux2",
+      "descricao": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "linguagem": "Go",
+      "estrelas_total": 8618,
+      "forks": 858,
+      "estrelas_hoje": 5
+    },
+    {
+      "posicao": 7,
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "link": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "descricao": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "linguagem": "Python",
+      "estrelas_total": 82220,
+      "forks": 14867,
+      "estrelas_hoje": 219
+    },
+    {
+      "posicao": 8,
+      "repo": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "descricao": "The Open Standard for Generative UI",
+      "linguagem": "TypeScript",
+      "estrelas_total": 21244,
+      "forks": 1685,
+      "estrelas_hoje": 1182
+    },
+    {
+      "posicao": 9,
+      "repo": "elastic/elasticsearch",
+      "link": "https://github.com/elastic/elasticsearch",
+      "descricao": "Free and Open Source, Distributed, RESTful Search Engine",
+      "linguagem": "Java",
+      "estrelas_total": 79027,
+      "forks": 26159,
+      "estrelas_hoje": 40
+    },
+    {
+      "posicao": 10,
+      "repo": "nodejs/node",
+      "link": "https://github.com/nodejs/node",
+      "descricao": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "linguagem": "JavaScript",
+      "estrelas_total": 123686,
+      "forks": 37981,
+      "estrelas_hoje": 79
+    },
+    {
+      "posicao": 11,
+      "repo": "magnitudedev/magnitude",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "descricao": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "linguagem": "Rust",
+      "estrelas_total": 12611,
+      "forks": 1070,
+      "estrelas_hoje": 1416
+    },
+    {
+      "posicao": 12,
+      "repo": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "descricao": "Autonomous Hacking Agent for Red Team",
+      "linguagem": "Python",
+      "estrelas_total": 8974,
+      "forks": 1817,
+      "estrelas_hoje": 713
+    },
+    {
+      "posicao": 13,
+      "repo": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "descricao": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "linguagem": "Python",
+      "estrelas_total": 82391,
+      "forks": 7945,
+      "estrelas_hoje": 464
+    },
+    {
+      "posicao": 14,
+      "repo": "rancher/rancher",
+      "link": "https://github.com/rancher/rancher",
+      "descricao": "Complete container management platform",
+      "linguagem": "Go",
+      "estrelas_total": 26156,
+      "forks": 3273,
+      "estrelas_hoje": 2
+    },
+    {
+      "posicao": 15,
+      "repo": "goharbor/harbor",
+      "link": "https://github.com/goharbor/harbor",
+      "descricao": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "linguagem": "Go",
+      "estrelas_total": 29926,
+      "forks": 5484,
+      "estrelas_hoje": 22
+    },
+    {
+      "posicao": 16,
+      "repo": "zeux/meshoptimizer",
+      "link": "https://github.com/zeux/meshoptimizer",
+      "descricao": "Mesh optimization library that makes meshes smaller and faster to render",
+      "linguagem": "C++",
+      "estrelas_total": 9242,
+      "forks": 816,
+      "estrelas_hoje": 60
+    },
+    {
+      "posicao": 17,
+      "repo": "jesdga95/basalt",
+      "link": "https://github.com/jesdga95/basalt",
+      "descricao": "Local inference engine optimized for NVIDIA Blackwell",
+      "linguagem": "C++",
+      "estrelas_total": 4431,
+      "forks": 887,
+      "estrelas_hoje": 616
+    },
+    {
+      "posicao": 18,
+      "repo": "prometheus/prometheus",
+      "link": "https://github.com/prometheus/prometheus",
+      "descricao": "The Prometheus monitoring system and time series database.",
+      "linguagem": "Go",
+      "estrelas_total": 68333,
+      "forks": 11143,
+      "estrelas_hoje": 42
+    },
+    {
+      "posicao": 19,
+      "repo": "grafana/loki",
+      "link": "https://github.com/grafana/loki",
+      "descricao": "Like Prometheus, but for logs.",
+      "linguagem": "Go",
+      "estrelas_total": 29441,
+      "forks": 4257,
+      "estrelas_hoje": 28
+    },
+    {
+      "posicao": 20,
+      "repo": "jackwener/OpenCLI",
+      "link": "https://github.com/jackwener/OpenCLI",
+      "descricao": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "linguagem": "JavaScript",
+      "estrelas_total": 32602,
+      "forks": 3280,
+      "estrelas_hoje": 576
+    },
+    {
+      "posicao": 21,
+      "repo": "andrewyng/openworker",
+      "link": "https://github.com/andrewyng/openworker",
+      "descricao": "",
+      "linguagem": "Python",
+      "estrelas_total": 22055,
+      "forks": 3291,
+      "estrelas_hoje": 241
+    }
+  ]
+}
