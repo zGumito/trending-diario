@@ -1,0 +1,128 @@
+{
+  "fonte": "https://github.com/trending?since=daily",
+  "coletado_em_brt": "2026-12-10T15:36-03:00",
+  "data": "2026-12-10",
+  "total": 12,
+  "repos": [
+    {
+      "posicao": 1,
+      "repo": "langbot-app/LangBot",
+      "link": "https://github.com/langbot-app/LangBot",
+      "descricao": "AI agents that work in your chats. Open-source platform connecting LLMs, Dify, n8n and knowledge bases to Slack, Discord, Telegram, WeChat, QQ and Lark. 让 AI 在对话里干活，开源多平台 AI 机器人。",
+      "linguagem": "Python",
+      "estrelas_total": 21508,
+      "forks": 2006,
+      "estrelas_hoje": 845
+    },
+    {
+      "posicao": 2,
+      "repo": "magnitudedev/magnitude",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "descricao": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "linguagem": "Rust",
+      "estrelas_total": 16112,
+      "forks": 1329,
+      "estrelas_hoje": 1750
+    },
+    {
+      "posicao": 3,
+      "repo": "mksglu/context-mode",
+      "link": "https://github.com/mksglu/context-mode",
+      "descricao": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "linguagem": "JavaScript",
+      "estrelas_total": 35771,
+      "forks": 2448,
+      "estrelas_hoje": 438
+    },
+    {
+      "posicao": 4,
+      "repo": "forcedotcom/sf-skills",
+      "link": "https://github.com/forcedotcom/sf-skills",
+      "descricao": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "linguagem": "Python",
+      "estrelas_total": 1302,
+      "forks": 429,
+      "estrelas_hoje": 4
+    },
+    {
+      "posicao": 5,
+      "repo": "NousResearch/hermes-agent",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "descricao": "The agent that grows with you",
+      "linguagem": "Python",
+      "estrelas_total": 270090,
+      "forks": 61666,
+      "estrelas_hoje": 376
+    },
+    {
+      "posicao": 6,
+      "repo": "hindsightai/hindsight",
+      "link": "https://github.com/hindsightai/hindsight",
+      "descricao": "Hindsight: Agent Memory That Learns",
+      "linguagem": "Python",
+      "estrelas_total": 69536,
+      "forks": 8409,
+      "estrelas_hoje": 2236
+    },
+    {
+      "posicao": 7,
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "link": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "descricao": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "linguagem": "CSS",
+      "estrelas_total": 10824,
+      "forks": 981,
+      "estrelas_hoje": 1193
+    },
+    {
+      "posicao": 8,
+      "repo": "zed-industries/gpui",
+      "link": "https://github.com/zed-industries/gpui",
+      "descricao": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "linguagem": "Rust",
+      "estrelas_total": 4356,
+      "forks": 116,
+      "estrelas_hoje": 918
+    },
+    {
+      "posicao": 9,
+      "repo": "koala73/worldmonitor",
+      "link": "https://github.com/koala73/worldmonitor",
+      "descricao": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "linguagem": "TypeScript",
+      "estrelas_total": 92157,
+      "forks": 14424,
+      "estrelas_hoje": 357
+    },
+    {
+      "posicao": 10,
+      "repo": "MiniMax-AI/minimax-code",
+      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "descricao": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "linguagem": "TypeScript",
+      "estrelas_total": 2907,
+      "forks": 359,
+      "estrelas_hoje": 200
+    },
+    {
+      "posicao": 11,
+      "repo": "elastic/elasticsearch",
+      "link": "https://github.com/elastic/elasticsearch",
+      "descricao": "Free and Open Source, Distributed, RESTful Search Engine",
+      "linguagem": "Java",
+      "estrelas_total": 79382,
+      "forks": 26191,
+      "estrelas_hoje": 233
+    },
+    {
+      "posicao": 12,
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "link": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "descricao": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "linguagem": "TypeScript",
+      "estrelas_total": 7099,
+      "forks": 1009,
+      "estrelas_hoje": 1094
+    }
+  ]
+}
