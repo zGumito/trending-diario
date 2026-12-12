@@ -1,0 +1,158 @@
+{
+  "fonte": "https://github.com/trending?since=daily",
+  "coletado_em_brt": "2026-12-12T00:19-03:00",
+  "data": "2026-12-12",
+  "total": 15,
+  "repos": [
+    {
+      "posicao": 1,
+      "repo": "mksglu/context-mode",
+      "link": "https://github.com/mksglu/context-mode",
+      "descricao": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "linguagem": "JavaScript",
+      "estrelas_total": 36932,
+      "forks": 2498,
+      "estrelas_hoje": 468
+    },
+    {
+      "posicao": 2,
+      "repo": "cloudflare/security-audit-skill",
+      "link": "https://github.com/cloudflare/security-audit-skill",
+      "descricao": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "linguagem": "JavaScript",
+      "estrelas_total": 85353,
+      "forks": 5883,
+      "estrelas_hoje": 462
+    },
+    {
+      "posicao": 3,
+      "repo": "langbot-app/LangBot",
+      "link": "https://github.com/langbot-app/LangBot",
+      "descricao": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "linguagem": "Python",
+      "estrelas_total": 23145,
+      "forks": 2227,
+      "estrelas_hoje": 1556
+    },
+    {
+      "posicao": 4,
+      "repo": "koala73/worldmonitor",
+      "link": "https://github.com/koala73/worldmonitor",
+      "descricao": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "linguagem": "TypeScript",
+      "estrelas_total": 93010,
+      "forks": 14600,
+      "estrelas_hoje": 675
+    },
+    {
+      "posicao": 5,
+      "repo": "KKKKhazix/khazix-skills",
+      "link": "https://github.com/KKKKhazix/khazix-skills",
+      "descricao": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "linguagem": "Python",
+      "estrelas_total": 23495,
+      "forks": 2481,
+      "estrelas_hoje": 178
+    },
+    {
+      "posicao": 6,
+      "repo": "hindsightai/hindsight",
+      "link": "https://github.com/hindsightai/hindsight",
+      "descricao": "Hindsight: Agent Memory That Learns",
+      "linguagem": "Python",
+      "estrelas_total": 70890,
+      "forks": 8716,
+      "estrelas_hoje": 1279
+    },
+    {
+      "posicao": 7,
+      "repo": "forcedotcom/sf-skills",
+      "link": "https://github.com/forcedotcom/sf-skills",
+      "descricao": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "linguagem": "Python",
+      "estrelas_total": 1533,
+      "forks": 547,
+      "estrelas_hoje": 213
+    },
+    {
+      "posicao": 8,
+      "repo": "MiniMax-AI/minimax-code",
+      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "descricao": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "linguagem": "TypeScript",
+      "estrelas_total": 3361,
+      "forks": 497,
+      "estrelas_hoje": 413
+    },
+    {
+      "posicao": 9,
+      "repo": "MervinPraison/PraisonAI",
+      "link": "https://github.com/MervinPraison/PraisonAI",
+      "descricao": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "linguagem": "Python",
+      "estrelas_total": 10064,
+      "forks": 1751,
+      "estrelas_hoje": 24
+    },
+    {
+      "posicao": 10,
+      "repo": "DietrichGebert/ponytail",
+      "link": "https://github.com/DietrichGebert/ponytail",
+      "descricao": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "linguagem": "JavaScript",
+      "estrelas_total": 209519,
+      "forks": 12223,
+      "estrelas_hoje": 643
+    },
+    {
+      "posicao": 11,
+      "repo": "weave-os/router",
+      "link": "https://github.com/weave-os/router",
+      "descricao": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "linguagem": "Go",
+      "estrelas_total": 6053,
+      "forks": 307,
+      "estrelas_hoje": 33
+    },
+    {
+      "posicao": 12,
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "link": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "descricao": "",
+      "linguagem": "Lua",
+      "estrelas_total": 2110,
+      "forks": 616,
+      "estrelas_hoje": 17
+    },
+    {
+      "posicao": 13,
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "link": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "descricao": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "linguagem": "CSS",
+      "estrelas_total": 12202,
+      "forks": 1144,
+      "estrelas_hoje": 1312
+    },
+    {
+      "posicao": 14,
+      "repo": "zed-industries/gpui",
+      "link": "https://github.com/zed-industries/gpui",
+      "descricao": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "linguagem": "Rust",
+      "estrelas_total": 5476,
+      "forks": 260,
+      "estrelas_hoje": 1080
+    },
+    {
+      "posicao": 15,
+      "repo": "xtool-org/xtool",
+      "link": "https://github.com/xtool-org/xtool",
+      "descricao": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "linguagem": "Swift",
+      "estrelas_total": 17532,
+      "forks": 1189,
+      "estrelas_hoje": 530
+    }
+  ]
+}
