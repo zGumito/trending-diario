@@ -1,0 +1,138 @@
+{
+  "fonte": "https://github.com/trending?since=daily",
+  "coletado_em_brt": "2026-12-15T01:00-03:00",
+  "data": "2026-12-15",
+  "total": 13,
+  "repos": [
+    {
+      "posicao": 1,
+      "repo": "heygen-com/hyperframes",
+      "link": "https://github.com/heygen-com/hyperframes",
+      "descricao": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "linguagem": "TypeScript",
+      "estrelas_total": 104720,
+      "forks": 9955,
+      "estrelas_hoje": 1514
+    },
+    {
+      "posicao": 2,
+      "repo": "mksglu/context-mode",
+      "link": "https://github.com/mksglu/context-mode",
+      "descricao": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "linguagem": "JavaScript",
+      "estrelas_total": 40466,
+      "forks": 2677,
+      "estrelas_hoje": 1527
+    },
+    {
+      "posicao": 3,
+      "repo": "abhinavxd/libredesk",
+      "link": "https://github.com/abhinavxd/libredesk",
+      "descricao": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "linguagem": "Go",
+      "estrelas_total": 5062,
+      "forks": 701,
+      "estrelas_hoje": 768
+    },
+    {
+      "posicao": 4,
+      "repo": "horizon-rust/horizon",
+      "link": "https://github.com/horizon-rust/horizon",
+      "descricao": "Minecraft 26.3 rewritten in Rust.",
+      "linguagem": "Rust",
+      "estrelas_total": 13083,
+      "forks": 2519,
+      "estrelas_hoje": 85
+    },
+    {
+      "posicao": 5,
+      "repo": "openai/skills",
+      "link": "https://github.com/openai/skills",
+      "descricao": "Skills Catalog for Codex",
+      "linguagem": "Python",
+      "estrelas_total": 29943,
+      "forks": 2234,
+      "estrelas_hoje": 95
+    },
+    {
+      "posicao": 6,
+      "repo": "Alishahryar1/free-claude-code",
+      "link": "https://github.com/Alishahryar1/free-claude-code",
+      "descricao": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "linguagem": "Python",
+      "estrelas_total": 80125,
+      "forks": 12465,
+      "estrelas_hoje": 496
+    },
+    {
+      "posicao": 7,
+      "repo": "twobirdsfly/Hentai-Park",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "descricao": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "linguagem": "TypeScript",
+      "estrelas_total": 15501,
+      "forks": 1815,
+      "estrelas_hoje": 3377
+    },
+    {
+      "posicao": 8,
+      "repo": "AlexsJones/llmfit",
+      "link": "https://github.com/AlexsJones/llmfit",
+      "descricao": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "linguagem": "Rust",
+      "estrelas_total": 40831,
+      "forks": 2938,
+      "estrelas_hoje": 547
+    },
+    {
+      "posicao": 9,
+      "repo": "KeygraphHQ/shannon",
+      "link": "https://github.com/KeygraphHQ/shannon",
+      "descricao": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "linguagem": "TypeScript",
+      "estrelas_total": 54154,
+      "forks": 6637,
+      "estrelas_hoje": 673
+    },
+    {
+      "posicao": 10,
+      "repo": "NousResearch/hermes-agent",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "descricao": "The agent that grows with you",
+      "linguagem": "Python",
+      "estrelas_total": 272393,
+      "forks": 62453,
+      "estrelas_hoje": 671
+    },
+    {
+      "posicao": 11,
+      "repo": "qbittorrent/qBittorrent",
+      "link": "https://github.com/qbittorrent/qBittorrent",
+      "descricao": "qBittorrent BitTorrent client",
+      "linguagem": "C++",
+      "estrelas_total": 42653,
+      "forks": 5164,
+      "estrelas_hoje": 45
+    },
+    {
+      "posicao": 12,
+      "repo": "openai/openai-cookbook",
+      "link": "https://github.com/openai/openai-cookbook",
+      "descricao": "Examples and guides for using the OpenAI API",
+      "linguagem": "Jupyter Notebook",
+      "estrelas_total": 78194,
+      "forks": 13259,
+      "estrelas_hoje": 61
+    },
+    {
+      "posicao": 13,
+      "repo": "Genymobile/scrcpy",
+      "link": "https://github.com/Genymobile/scrcpy",
+      "descricao": "Display and control your Android device",
+      "linguagem": "C",
+      "estrelas_total": 157916,
+      "forks": 14520,
+      "estrelas_hoje": 174
+    }
+  ]
+}
