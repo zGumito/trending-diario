@@ -1,0 +1,138 @@
+{
+  "fonte": "https://github.com/trending?since=daily",
+  "coletado_em_brt": "2026-12-19T06:27-03:00",
+  "data": "2026-12-19",
+  "total": 13,
+  "repos": [
+    {
+      "posicao": 1,
+      "repo": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "descricao": "Skills for Real Engineers. Straight from my .agents directory.",
+      "linguagem": "Shell",
+      "estrelas_total": 352436,
+      "forks": 29891,
+      "estrelas_hoje": 1243
+    },
+    {
+      "posicao": 2,
+      "repo": "Leonxlnx/cinetic",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "descricao": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "linguagem": "TypeScript",
+      "estrelas_total": 4462,
+      "forks": 299,
+      "estrelas_hoje": 677
+    },
+    {
+      "posicao": 3,
+      "repo": "openai/plugins",
+      "link": "https://github.com/openai/plugins",
+      "descricao": "OpenAI Plugins",
+      "linguagem": "JavaScript",
+      "estrelas_total": 12155,
+      "forks": 1428,
+      "estrelas_hoje": 1136
+    },
+    {
+      "posicao": 4,
+      "repo": "php/php-src",
+      "link": "https://github.com/php/php-src",
+      "descricao": "The PHP Interpreter",
+      "linguagem": "C",
+      "estrelas_total": 42012,
+      "forks": 8567,
+      "estrelas_hoje": 24
+    },
+    {
+      "posicao": 5,
+      "repo": "google-gemini/gemini-skills",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "descricao": "Skills for the Gemini API, SDK and model/agent interactions",
+      "linguagem": "Python",
+      "estrelas_total": 6737,
+      "forks": 687,
+      "estrelas_hoje": 718
+    },
+    {
+      "posicao": 6,
+      "repo": "commaai/openpilot",
+      "link": "https://github.com/commaai/openpilot",
+      "descricao": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "linguagem": "Python",
+      "estrelas_total": 65962,
+      "forks": 11628,
+      "estrelas_hoje": 719
+    },
+    {
+      "posicao": 7,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "descricao": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "linguagem": "HTML",
+      "estrelas_total": 73870,
+      "forks": 7162,
+      "estrelas_hoje": 1184
+    },
+    {
+      "posicao": 8,
+      "repo": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "descricao": "An agentic skills framework & software development methodology that works.",
+      "linguagem": "Shell",
+      "estrelas_total": 340618,
+      "forks": 30313,
+      "estrelas_hoje": 712
+    },
+    {
+      "posicao": 9,
+      "repo": "unitycatalog/unitycatalog",
+      "link": "https://github.com/unitycatalog/unitycatalog",
+      "descricao": "Open, Multi-modal Catalog for Data & AI",
+      "linguagem": "Java",
+      "estrelas_total": 4149,
+      "forks": 763,
+      "estrelas_hoje": 68
+    },
+    {
+      "posicao": 10,
+      "repo": "fastrepl/anarlog",
+      "link": "https://github.com/fastrepl/anarlog",
+      "descricao": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "linguagem": "Rust",
+      "estrelas_total": 10760,
+      "forks": 891,
+      "estrelas_hoje": 24
+    },
+    {
+      "posicao": 11,
+      "repo": "aquasecurity/trivy",
+      "link": "https://github.com/aquasecurity/trivy",
+      "descricao": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "linguagem": "Go",
+      "estrelas_total": 41184,
+      "forks": 1096,
+      "estrelas_hoje": 323
+    },
+    {
+      "posicao": 12,
+      "repo": "vllm-project/vllm-ascend",
+      "link": "https://github.com/vllm-project/vllm-ascend",
+      "descricao": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "linguagem": "Python",
+      "estrelas_total": 3534,
+      "forks": 3085,
+      "estrelas_hoje": 22
+    },
+    {
+      "posicao": 13,
+      "repo": "NVIDIA/physicsnemo",
+      "link": "https://github.com/NVIDIA/physicsnemo",
+      "descricao": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "linguagem": "Python",
+      "estrelas_total": 3917,
+      "forks": 896,
+      "estrelas_hoje": 38
+    }
+  ]
+}
