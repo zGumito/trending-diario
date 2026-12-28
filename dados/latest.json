@@ -1,158 +1,108 @@
 {
   "fonte": "https://github.com/trending?since=daily",
-  "coletado_em_brt": "2026-12-27T07:32-03:00",
-  "data": "2026-12-27",
-  "total": 15,
+  "coletado_em_brt": "2026-12-28T08:56-03:00",
+  "data": "2026-12-28",
+  "total": 10,
   "repos": [
     {
       "posicao": 1,
-      "repo": "Thysrael/Horizon",
-      "link": "https://github.com/Thysrael/Horizon",
-      "descricao": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "linguagem": "Python",
-      "estrelas_total": 20196,
-      "forks": 2767,
-      "estrelas_hoje": 1276
-    },
-    {
-      "posicao": 2,
       "repo": "0x0funky/agent-sprite-forge",
       "link": "https://github.com/0x0funky/agent-sprite-forge",
       "descricao": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "linguagem": "Python",
-      "estrelas_total": 8407,
-      "forks": 793,
-      "estrelas_hoje": 512
+      "estrelas_total": 9962,
+      "forks": 878,
+      "estrelas_hoje": 1490
+    },
+    {
+      "posicao": 2,
+      "repo": "Thysrael/Horizon",
+      "link": "https://github.com/Thysrael/Horizon",
+      "descricao": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "linguagem": "Python",
+      "estrelas_total": 22101,
+      "forks": 2918,
+      "estrelas_hoje": 1851
     },
     {
       "posicao": 3,
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "descricao": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "linguagem": "Python",
-      "estrelas_total": 173488,
-      "forks": 17992,
-      "estrelas_hoje": 1299
+      "repo": "thisnick/agent-wechat",
+      "link": "https://github.com/thisnick/agent-wechat",
+      "descricao": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "linguagem": "Rust",
+      "estrelas_total": 2845,
+      "forks": 1343,
+      "estrelas_hoje": 1183
     },
     {
       "posicao": 4,
+      "repo": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "descricao": "Autonomous Hacking Agent for Red Team",
+      "linguagem": "Python",
+      "estrelas_total": 26801,
+      "forks": 4684,
+      "estrelas_hoje": 1547
+    },
+    {
+      "posicao": 5,
+      "repo": "NVIDIA/warp",
+      "link": "https://github.com/NVIDIA/warp",
+      "descricao": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "linguagem": "Python",
+      "estrelas_total": 8417,
+      "forks": 852,
+      "estrelas_hoje": 680
+    },
+    {
+      "posicao": 6,
+      "repo": "lusor-ai/lusor",
+      "link": "https://github.com/lusor-ai/lusor",
+      "descricao": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "linguagem": "TypeScript",
+      "estrelas_total": 2199,
+      "forks": 366,
+      "estrelas_hoje": 922
+    },
+    {
+      "posicao": 7,
       "repo": "google/or-tools",
       "link": "https://github.com/google/or-tools",
       "descricao": "Google's Operations Research tools:",
       "linguagem": "C++",
-      "estrelas_total": 15615,
-      "forks": 2710,
-      "estrelas_hoje": 207
-    },
-    {
-      "posicao": 5,
-      "repo": "kalil0321/reverse-api-engineer",
-      "link": "https://github.com/kalil0321/reverse-api-engineer",
-      "descricao": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "linguagem": "Python",
-      "estrelas_total": 13470,
-      "forks": 1234,
-      "estrelas_hoje": 1380
-    },
-    {
-      "posicao": 6,
-      "repo": "anthropics/claude-code-action",
-      "link": "https://github.com/anthropics/claude-code-action",
-      "descricao": "",
-      "linguagem": "TypeScript",
-      "estrelas_total": 11140,
-      "forks": 2429,
-      "estrelas_hoje": 253
-    },
-    {
-      "posicao": 7,
-      "repo": "thesysdev/openui",
-      "link": "https://github.com/thesysdev/openui",
-      "descricao": "The Open Standard for Generative UI",
-      "linguagem": "TypeScript",
-      "estrelas_total": 27135,
-      "forks": 1767,
-      "estrelas_hoje": 938
+      "estrelas_total": 16261,
+      "forks": 2777,
+      "estrelas_hoje": 604
     },
     {
       "posicao": 8,
-      "repo": "alibaba/open-code-review",
-      "link": "https://github.com/alibaba/open-code-review",
-      "descricao": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "linguagem": "Go",
-      "estrelas_total": 62071,
-      "forks": 4811,
-      "estrelas_hoje": 433
+      "repo": "Panniantong/Agent-Reach",
+      "link": "https://github.com/Panniantong/Agent-Reach",
+      "descricao": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "linguagem": "Python",
+      "estrelas_total": 127920,
+      "forks": 11565,
+      "estrelas_hoje": 2228
     },
     {
       "posicao": 9,
-      "repo": "google-gemini/demolab",
-      "link": "https://github.com/google-gemini/demolab",
-      "descricao": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "linguagem": "JavaScript",
-      "estrelas_total": 10973,
-      "forks": 678,
-      "estrelas_hoje": 740
-    },
-    {
-      "posicao": 10,
-      "repo": "future-agi/future-agi",
-      "link": "https://github.com/future-agi/future-agi",
-      "descricao": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "linguagem": "Python",
-      "estrelas_total": 6757,
-      "forks": 811,
-      "estrelas_hoje": 906
-    },
-    {
-      "posicao": 11,
-      "repo": "sergebulaev/linkedin-skills",
-      "link": "https://github.com/sergebulaev/linkedin-skills",
-      "descricao": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "linguagem": "Python",
-      "estrelas_total": 7534,
-      "forks": 1129,
-      "estrelas_hoje": 71
-    },
-    {
-      "posicao": 12,
-      "repo": "meta/astryx",
-      "link": "https://github.com/meta/astryx",
-      "descricao": "An open source design system that's fully customizable and agent ready",
-      "linguagem": "TypeScript",
-      "estrelas_total": 37987,
-      "forks": 2884,
-      "estrelas_hoje": 183
-    },
-    {
-      "posicao": 13,
-      "repo": "RxinnotRstar/Rxinns-video-museum",
-      "link": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-      "descricao": "收录某些奇怪的视频。",
-      "linguagem": "JavaScript",
-      "estrelas_total": 6573,
-      "forks": 396,
-      "estrelas_hoje": 930
-    },
-    {
-      "posicao": 14,
       "repo": "opendatalab/MinerU",
       "link": "https://github.com/opendatalab/MinerU",
       "descricao": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "linguagem": "Python",
-      "estrelas_total": 86685,
-      "forks": 7084,
-      "estrelas_hoje": 71
+      "estrelas_total": 87801,
+      "forks": 7136,
+      "estrelas_hoje": 1076
     },
     {
-      "posicao": 15,
-      "repo": "agegr/pi-web",
-      "link": "https://github.com/agegr/pi-web",
-      "descricao": "Web UI for the pi coding agent",
-      "linguagem": "TypeScript",
-      "estrelas_total": 9423,
-      "forks": 1431,
-      "estrelas_hoje": 157
+      "posicao": 10,
+      "repo": "sergebulaev/linkedin-skills",
+      "link": "https://github.com/sergebulaev/linkedin-skills",
+      "descricao": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "linguagem": "Python",
+      "estrelas_total": 8491,
+      "forks": 1176,
+      "estrelas_hoje": 911
     }
   ]
 }
