@@ -1,0 +1,118 @@
+{
+  "fonte": "https://github.com/trending?since=daily",
+  "coletado_em_brt": "2026-12-29T08:21-03:00",
+  "data": "2026-12-29",
+  "total": 11,
+  "repos": [
+    {
+      "posicao": 1,
+      "repo": "0x0funky/agent-sprite-forge",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
+      "descricao": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "linguagem": "Python",
+      "estrelas_total": 11932,
+      "forks": 991,
+      "estrelas_hoje": 2028
+    },
+    {
+      "posicao": 2,
+      "repo": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "descricao": "Autonomous Hacking Agent for Red Team",
+      "linguagem": "Python",
+      "estrelas_total": 29200,
+      "forks": 5152,
+      "estrelas_hoje": 2514
+    },
+    {
+      "posicao": 3,
+      "repo": "Thysrael/Horizon",
+      "link": "https://github.com/Thysrael/Horizon",
+      "descricao": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "linguagem": "Python",
+      "estrelas_total": 23243,
+      "forks": 3017,
+      "estrelas_hoje": 1223
+    },
+    {
+      "posicao": 4,
+      "repo": "thisnick/agent-wechat",
+      "link": "https://github.com/thisnick/agent-wechat",
+      "descricao": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "linguagem": "Rust",
+      "estrelas_total": 4684,
+      "forks": 1991,
+      "estrelas_hoje": 1875
+    },
+    {
+      "posicao": 5,
+      "repo": "shinyobjectz/raea",
+      "link": "https://github.com/shinyobjectz/raea",
+      "descricao": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "linguagem": "TypeScript",
+      "estrelas_total": 7025,
+      "forks": 564,
+      "estrelas_hoje": 222
+    },
+    {
+      "posicao": 6,
+      "repo": "infiniflow/ragflow",
+      "link": "https://github.com/infiniflow/ragflow",
+      "descricao": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "linguagem": "Go",
+      "estrelas_total": 96368,
+      "forks": 11822,
+      "estrelas_hoje": 273
+    },
+    {
+      "posicao": 7,
+      "repo": "Panniantong/Agent-Reach",
+      "link": "https://github.com/Panniantong/Agent-Reach",
+      "descricao": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "linguagem": "Python",
+      "estrelas_total": 129507,
+      "forks": 11646,
+      "estrelas_hoje": 1682
+    },
+    {
+      "posicao": 8,
+      "repo": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "descricao": "Skills for Real Engineers. Straight from my .agents directory.",
+      "linguagem": "Shell",
+      "estrelas_total": 359994,
+      "forks": 30474,
+      "estrelas_hoje": 1073
+    },
+    {
+      "posicao": 9,
+      "repo": "pbakaus/impeccable",
+      "link": "https://github.com/pbakaus/impeccable",
+      "descricao": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "linguagem": "Rust",
+      "estrelas_total": 132454,
+      "forks": 8125,
+      "estrelas_hoje": 528
+    },
+    {
+      "posicao": 10,
+      "repo": "HeyPuter/everything",
+      "link": "https://github.com/HeyPuter/everything",
+      "descricao": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "linguagem": "JavaScript",
+      "estrelas_total": 16375,
+      "forks": 1625,
+      "estrelas_hoje": 2380
+    },
+    {
+      "posicao": 11,
+      "repo": "NousResearch/hermes-agent",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "descricao": "The agent that grows with you",
+      "linguagem": "Python",
+      "estrelas_total": 277135,
+      "forks": 63744,
+      "estrelas_hoje": 365
+    }
+  ]
+}
