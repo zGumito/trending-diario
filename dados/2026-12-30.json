@@ -1,0 +1,168 @@
+{
+  "fonte": "https://github.com/trending?since=daily",
+  "coletado_em_brt": "2026-12-30T07:57-03:00",
+  "data": "2026-12-30",
+  "total": 16,
+  "repos": [
+    {
+      "posicao": 1,
+      "repo": "cursor/plugins",
+      "link": "https://github.com/cursor/plugins",
+      "descricao": "Cursor plugin specification and official plugins",
+      "linguagem": "TypeScript",
+      "estrelas_total": 31488,
+      "forks": 3348,
+      "estrelas_hoje": 2631
+    },
+    {
+      "posicao": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
+      "descricao": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "linguagem": "Python",
+      "estrelas_total": 14190,
+      "forks": 1146,
+      "estrelas_hoje": 2086
+    },
+    {
+      "posicao": 3,
+      "repo": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "descricao": "Skills for Real Engineers. Straight from my .agents directory.",
+      "linguagem": "Shell",
+      "estrelas_total": 361580,
+      "forks": 30590,
+      "estrelas_hoje": 1134
+    },
+    {
+      "posicao": 4,
+      "repo": "OpenBMB/VoxCPM",
+      "link": "https://github.com/OpenBMB/VoxCPM",
+      "descricao": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "linguagem": "Python",
+      "estrelas_total": 46306,
+      "forks": 5249,
+      "estrelas_hoje": 864
+    },
+    {
+      "posicao": 5,
+      "repo": "pbakaus/impeccable",
+      "link": "https://github.com/pbakaus/impeccable",
+      "descricao": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "linguagem": "Rust",
+      "estrelas_total": 133456,
+      "forks": 8173,
+      "estrelas_hoje": 561
+    },
+    {
+      "posicao": 6,
+      "repo": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "descricao": "Autonomous Hacking Agent for Red Team",
+      "linguagem": "Python",
+      "estrelas_total": 31195,
+      "forks": 5472,
+      "estrelas_hoje": 2508
+    },
+    {
+      "posicao": 7,
+      "repo": "infiniflow/ragflow",
+      "link": "https://github.com/infiniflow/ragflow",
+      "descricao": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "linguagem": "Go",
+      "estrelas_total": 96978,
+      "forks": 11887,
+      "estrelas_hoje": 280
+    },
+    {
+      "posicao": 8,
+      "repo": "thisnick/agent-wechat",
+      "link": "https://github.com/thisnick/agent-wechat",
+      "descricao": "Paused. Updates: thisnick.me/updates",
+      "linguagem": "Rust",
+      "estrelas_total": 5685,
+      "forks": 2275,
+      "estrelas_hoje": 1877
+    },
+    {
+      "posicao": 9,
+      "repo": "coreyhaines31/marketingskills",
+      "link": "https://github.com/coreyhaines31/marketingskills",
+      "descricao": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "linguagem": "JavaScript",
+      "estrelas_total": 69555,
+      "forks": 10439,
+      "estrelas_hoje": 375
+    },
+    {
+      "posicao": 10,
+      "repo": "opendatalab/MinerU",
+      "link": "https://github.com/opendatalab/MinerU",
+      "descricao": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "linguagem": "Python",
+      "estrelas_total": 89244,
+      "forks": 7206,
+      "estrelas_hoje": 1025
+    },
+    {
+      "posicao": 11,
+      "repo": "firecrawl/firecrawl",
+      "link": "https://github.com/firecrawl/firecrawl",
+      "descricao": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "linguagem": "TypeScript",
+      "estrelas_total": 225721,
+      "forks": 11779,
+      "estrelas_hoje": 504
+    },
+    {
+      "posicao": 12,
+      "repo": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "descricao": "An agentic skills framework & software development methodology that works.",
+      "linguagem": "Shell",
+      "estrelas_total": 345783,
+      "forks": 30643,
+      "estrelas_hoje": 584
+    },
+    {
+      "posicao": 13,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "descricao": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "linguagem": "Rust",
+      "estrelas_total": 5043,
+      "forks": 408,
+      "estrelas_hoje": 541
+    },
+    {
+      "posicao": 14,
+      "repo": "yushui2022/Moltskin-Browser",
+      "link": "https://github.com/yushui2022/Moltskin-Browser",
+      "descricao": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "linguagem": "Python",
+      "estrelas_total": 2487,
+      "forks": 399,
+      "estrelas_hoje": 480
+    },
+    {
+      "posicao": 15,
+      "repo": "NousResearch/hermes-agent",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "descricao": "The agent that grows with you",
+      "linguagem": "Python",
+      "estrelas_total": 277848,
+      "forks": 63883,
+      "estrelas_hoje": 390
+    },
+    {
+      "posicao": 16,
+      "repo": "togg53192-cmd/jailbreaks",
+      "link": "https://github.com/togg53192-cmd/jailbreaks",
+      "descricao": "LIST OF ALL MY JAILBREAKS",
+      "linguagem": null,
+      "estrelas_total": 32171,
+      "forks": 6677,
+      "estrelas_hoje": 1158
+    }
+  ]
+}
